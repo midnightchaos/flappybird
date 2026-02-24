@@ -1,0 +1,3 @@
+@echo off
+echo Starting Flappy Gesture Birds...
+npm run dev

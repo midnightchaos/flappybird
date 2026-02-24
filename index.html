@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Gesture Birds</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="ui-container">
+            <div id="menu" class="overlay">
+                <h1>FLAPPY GESTURE</h1>
+                <p>Control the bird with your hand!</p>
+                <div class="instructions">
+                    <div class="gesture-icon">✋</div>
+                    <p>Lift your hand quickly to FLAP</p>
+                </div>
+                <button id="start-btn">START GAME</button>
+            </div>
+
+            <div id="game-overlay" class="hidden">
+                <div class="score-container">
+                    <span id="score-label">SCORE: </span>
+                    <span id="score-value">0</span>
+                </div>
+            </div>
+
+            <div id="game-over" class="overlay hidden">
+                <h2>GAME OVER</h2>
+                <div class="final-score">
+                    <p>SCORE</p>
+                    <span id="final-score-value">0</span>
+                </div>
+                <button id="restart-btn">TRY AGAIN</button>
+            </div>
+
+            <div id="camera-preview">
+                <video id="input-video" playsinline></video>
+                <canvas id="output-canvas"></canvas>
+                <div id="camera-status">Initializing Camera...</div>
+            </div>
+        </div>
+
+        <div id="loading-screen" class="overlay">
+            <div class="loader"></div>
+            <p>Loading AI Hand Tracking...</p>
+        </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
